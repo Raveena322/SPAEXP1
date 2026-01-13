@@ -1,0 +1,128 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.btn {
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: darkblue;
+}
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f8;
+
+}
+
+
+
+.card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+
+.card h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card h2 {
+  font-size: 40px;
+  margin: 20px 0;
+  color: #007bff;
+}
+.btn-group {
+  display: flex;
+  gap: 25px;              
+  justify-content: center;
+  margin-top: 20px;
+}
+.btn {
+  padding: 14px 35px;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.increase {
+  background: linear-gradient(135deg, #28a745, #5cd65c);
+  border-color: #1e7e34;
+  color: white;
+}
+
+.increase:hover {
+  background: linear-gradient(135deg, #1e7e34, #28a745);
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 12px 25px rgba(40, 167, 69, 0.4);
+}
+
+.decrease:hover {
+  background: linear-gradient(135deg, #bd2130, #dc3545);
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 12px 25px rgba(220, 53, 69, 0.4);
+}
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+.counter-box {
+  border: 2px solid #007bff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  background-color: #f9fbff;
+}
